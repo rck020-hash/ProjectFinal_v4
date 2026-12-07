@@ -123,4 +123,4 @@ else:
         st.subheader("Individual applicant results")
         st.dataframe(results, hide_index=True, use_container_width=True, column_config={"Default_Probability": st.column_config.NumberColumn("Default probability (0–1)", format="%.4f")})
         st.download_button("Download prediction results", results.to_csv(index=False), "credit_risk_predictions.csv", "text/csv")
-        st.caption("Predicted default means the estimated probability meets or exceeds the threshold; it is not a known outcome."
+        st.caption("Predicted default means the estimated probability meets or exceeds the threshold; it is not a known outcome.")
