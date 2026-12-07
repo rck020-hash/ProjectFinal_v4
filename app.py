@@ -17,7 +17,7 @@ st.set_page_config(
     layout="centered"
 )
 
-st.title("💳 Consumer Credit Risk Assessment App")
+st.title("💳 Consumer Credit Risk Assessment Apps")
 st.write("""
 This decision-support tool evaluates the credit risk of loan applicants using a tuned Logistic Regression classifier. 
 The model has been optimized with a **custom financial cost scorer** (False Negatives cost $5,000; False Positives cost $1,000) 
