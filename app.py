@@ -51,6 +51,11 @@ homeownership_categories = pkg["homeownership_categories"]
 # ==========================================
 # 3. Form Input Widgets
 # ==========================================
+uploaded_file = st.file_uploader(
+    "Upload applicant CSV", 
+    type=["csv"]
+)
+
 st.header("Applicant Profile")
 with st.form("credit_form"):
     col1, col2 = st.columns(2)
